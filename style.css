@@ -1,0 +1,171 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Open Sans", sans-serif;
+    
+}
+
+/* This one is for if a image comes so big or small it will make it good size  */
+img {
+    max-width: 100%; 
+}
+
+/* so that it keep every element in the center  */
+.container {
+    max-width: 1280px;
+    margin: auto;
+}
+
+header{
+    background-color: rgb(255, 253, 253);
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0px;
+    
+
+}
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+    align-items: center;
+    
+}
+ul li a {
+    text-decoration: none;
+}
+.logo {
+    font-weight: bold ;
+    font-size: 50px;
+    
+
+
+}
+.logo-r{
+    color:#fd6e0aFF;
+}
+
+/*common button style*/
+.common-btn {
+    background-color:#fd6e0aFF ;
+    font-weight: bold;
+    color: white;
+    border-radius: 5px;
+    height: 50px;
+    width: 120px;
+    border: none;
+    padding: 6px 15px;
+    font-size: 13px;
+    cursor: pointer;
+
+    
+}
+
+/* Hover animation for the button  */
+.common-btn:hover{
+    background-color: rgb(246, 244, 242);
+    color:#fd6e0aFF;
+    border: 1px solid #fd6e0aFF;
+}
+.outline-btn:hover{
+    background-color: #fd6e0aFF;
+    color:rgb(254, 254, 254);
+    
+}
+.outline-btn {
+    background-color:rgb(252, 252, 252) ;
+    font-weight: bold;
+    color: #fd6e0aFF;
+    border-radius: 5px;
+    height: 50px;
+    width: 112px;
+    border: 1px solid #fd6e0aFF;
+    padding: 6px 15px;
+    font-size: 17px;
+    cursor: pointer;
+}
+.two-btn{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+/* Hero section style  */
+.hero-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.hero-left h2{
+    font-weight: bold;
+    font-size: 40px;
+}
+.hero-left-p1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+.two-btn{
+    margin-top: 10px;
+}
+.hero-bg-color{
+    background-color: rgb(252, 202, 152);
+}
+/* about section design  */
+.about-parent{
+    background-color: #fff8f3;
+    margin: 70px auto;
+    border-radius: 10px;
+    padding: 70px;
+    text-align: center;
+
+}
+.about-parent p {
+    margin: 10px 0;
+}
+.about-box-parent{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;   
+}
+.about-box-parent .box{
+    background-color: #fff8f3;
+}
+/* what i do section start  */
+
+.what-i-do-container{
+    text-align: center;
+
+}
+.what-i-do-card{
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+    padding: 10px;
+    justify-content: center;
+    
+    
+}
+.card{
+    background-color: #fff8f3;
+    border-radius: 15px;
+    padding: 10px;
+    height: 300px;
+    width: 200px;
+    text-align: left;
+    font-size: small;
+    
+}
+.card img {
+    max-width: 20px;
+    height:auto;
+}
+.card p
+.card h3
+.card img{
+    margin: 15px 20px;
+}
